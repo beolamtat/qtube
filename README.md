@@ -35,6 +35,25 @@ Chọn phiên bản phù hợp với thiết bị của bạn:
 |  **macOS** | **Mac chip Intel** | `.dmg` | [Tải về QDown-1.0.8-Intel.dmg](https://github.com/beolamtat/qtube/releases/download/v1.0.8/QDown-1.0.8-Intel.dmg) |
 | 🪟 **Windows** | **Windows 10 / 11 (64-bit)** | `.exe` | [Tải về QDown-1.0.8-Windows-x64-Setup.exe](https://github.com/beolamtat/qtube/releases/download/v1.0.8/QDown-1.0.8-Windows-x64-Setup.exe) |
 
+### 🧪 Bản thử nghiệm QDown 2.0.0 (Pre-release)
+
+QDown 2.0.0 được **viết lại hoàn toàn**, Mac và Windows giờ có cùng tính năng. Đây là bản thử nghiệm: người dùng 1.0.8 **không** bị tự động cập nhật. Muốn dùng thử thì tải trực tiếp:
+
+| Hệ điều hành | Dòng máy | Link tải bản thử nghiệm |
+| :--- | :--- | :--- |
+|  **macOS 13+** | Apple Silicon | [QDown-2.0.0-AppleSilicon.dmg](https://github.com/beolamtat/qtube/releases/download/v2.0.0/QDown-2.0.0-AppleSilicon.dmg) (~66 MB) |
+|  **macOS 13+** | Chip Intel | [QDown-2.0.0-Intel.dmg](https://github.com/beolamtat/qtube/releases/download/v2.0.0/QDown-2.0.0-Intel.dmg) (~68 MB) |
+| 🪟 **Windows 10 / 11** | 64-bit | [QDown-2.0.0-Windows-x64-Setup.exe](https://github.com/beolamtat/qtube/releases/download/v2.0.0/QDown-2.0.0-Windows-x64-Setup.exe) (~86 MB) |
+
+**Điểm mới chính:**
+- Chọn chất lượng riêng cho từng link, kèm dung lượng ước tính. Không cần chờ đọc xong, bấm Tải là app lấy bản tốt nhất.
+- Ưu tiên H.264 + AAC, file mở được ngay. Video dọc (Shorts/TikTok/Reels) báo đúng độ phân giải.
+- Tạm dừng / tiếp tục từng video, hẹn giờ tải, kéo-thả sắp xếp hàng đợi, mẫu tên file, giới hạn tốc độ, proxy, lịch sử tải.
+- Đã thử tải thật: YouTube, TikTok, Facebook, Instagram, X, SoundCloud, Dailymotion, Twitch. Lỗi được báo bằng tiếng Việt, kèm cách khắc phục.
+- Bộ cài Windows không còn cần .NET 8 hay Windows App SDK.
+
+Xem đầy đủ tại [ghi chú phát hành v2.0.0](https://github.com/beolamtat/qtube/releases/tag/v2.0.0).
+
 **Mới ở v1.0.8:**
 - **Nhận diện thông minh & Hộp thoại YouTube Mix:** Tự động phát hiện các đài phát / danh sách kết hợp YouTube Mix (`RD...`, `UL...`, `PU...`) khi copy link, hiển thị lựa chọn thông minh *"Chỉ tải video này (Khuyên dùng)"* hoặc *"Xem & Tải toàn bộ danh sách Mix"*, tránh vô tình kéo hàng chục video gợi ý vào hàng chờ. Hỗ trợ lọc theo ca sĩ/nghệ sĩ trong danh sách.
 - **Trích xuất liên kết chuẩn xác (Link Trimming):** Tự động lọc bỏ các dấu câu thừa ở cuối URL khi dán/sao chép (`. , ; ! ? ) ] } ' "`), tương thích trên cả macOS và Windows.
