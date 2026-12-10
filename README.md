@@ -10,15 +10,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/beolamtat/qtube/releases/download/v2.0.0/QDown-2.0.0-AppleSilicon.dmg">
+  <a href="https://github.com/beolamtat/qtube/releases/download/v2.0.1/QDown-2.0.1-AppleSilicon.dmg">
     <img src="https://img.shields.io/badge/macOS-Apple%20Silicon%20(.dmg)-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Apple Silicon">
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/beolamtat/qtube/releases/download/v2.0.0/QDown-2.0.0-Intel.dmg">
+  <a href="https://github.com/beolamtat/qtube/releases/download/v2.0.1/QDown-2.0.1-Intel.dmg">
     <img src="https://img.shields.io/badge/macOS-Intel%20Chip%20(.dmg)-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Intel">
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/beolamtat/qtube/releases/download/v2.0.0/QDown-2.0.0-Windows-x64-Setup.exe">
+  <a href="https://github.com/beolamtat/qtube/releases/download/v2.0.1/QDown-2.0.1-Windows-x64-Setup.exe">
     <img src="https://img.shields.io/badge/Windows-10%2F11%20x64%20(.exe)-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows Setup">
   </a>
 </p>
@@ -31,9 +31,12 @@ Chọn phiên bản phù hợp với thiết bị của bạn:
 
 | Hệ điều hành | Dòng máy / Cấu hình | Định dạng | Link tải trực tiếp |
 | :--- | :--- | :---: | :--- |
-|  **macOS** | **Mac Apple Silicon** | `.dmg` | [Tải về QDown-2.0.0-AppleSilicon.dmg](https://github.com/beolamtat/qtube/releases/download/v2.0.0/QDown-2.0.0-AppleSilicon.dmg) |
-|  **macOS** | **Mac chip Intel** | `.dmg` | [Tải về QDown-2.0.0-Intel.dmg](https://github.com/beolamtat/qtube/releases/download/v2.0.0/QDown-2.0.0-Intel.dmg) |
-| 🪟 **Windows** | **Windows 10 / 11 (64-bit)** | `.exe` | [Tải về QDown-2.0.0-Windows-x64-Setup.exe](https://github.com/beolamtat/qtube/releases/download/v2.0.0/QDown-2.0.0-Windows-x64-Setup.exe) |
+|  **macOS** | **Mac Apple Silicon** | `.dmg` | [Tải về QDown-2.0.1-AppleSilicon.dmg](https://github.com/beolamtat/qtube/releases/download/v2.0.1/QDown-2.0.1-AppleSilicon.dmg) |
+|  **macOS** | **Mac chip Intel** | `.dmg` | [Tải về QDown-2.0.1-Intel.dmg](https://github.com/beolamtat/qtube/releases/download/v2.0.1/QDown-2.0.1-Intel.dmg) |
+| 🪟 **Windows** | **Windows 10 / 11 (64-bit)** | `.exe` | [Tải về QDown-2.0.1-Windows-x64-Setup.exe](https://github.com/beolamtat/qtube/releases/download/v2.0.1/QDown-2.0.1-Windows-x64-Setup.exe) |
+
+**Mới ở v2.0.1:**
+- **Mở link từ trang web thẳng vào QDown:** trên [qdown.vercel.app](https://qdown.vercel.app), dán link video rồi bấm **Mở trong QDown**, app tự hiện lên với link có sẵn để tải.
 
 **Mới ở v2.0.0 — viết lại hoàn toàn, Mac và Windows cùng tính năng:**
 - **Chọn chất lượng riêng cho từng link**, kèm dung lượng ước tính (4K / 2K / 1080p / 720p / 480p / MP3 / M4A). Không cần chờ đọc xong: bấm Tải là app lấy bản tốt nhất.
@@ -41,7 +44,7 @@ Chọn phiên bản phù hợp với thiết bị của bạn:
 - **Tạm dừng / Tiếp tục** từng video, **hẹn giờ tải** (ví dụ 23:00–06:00), **kéo-thả sắp xếp hàng đợi**, **mẫu tên file**, giới hạn tốc độ, proxy, **lịch sử tải**.
 - **Sửa gốc lỗi tải YouTube**: yt-dlp 2026.12.06, kèm sẵn ffprobe để SponsorBlock cắt được đoạn tài trợ.
 - Đã thử tải thật: YouTube (video, Shorts, Music, playlist, Mix), TikTok, Facebook, Instagram, X, SoundCloud, Dailymotion, Twitch. Lỗi được báo bằng tiếng Việt, kèm cách khắc phục.
-- **Đang dùng 1.0.8?** App sẽ tự mời cập nhật; hàng đợi và cài đặt cũ được giữ nguyên.
+- **Đang dùng 1.0.8 hoặc 2.0.0?** App sẽ tự mời cập nhật; hàng đợi và cài đặt cũ được giữ nguyên.
 
 Xem đầy đủ tại [ghi chú phát hành v2.0.0](https://github.com/beolamtat/qtube/releases/tag/v2.0.0).
 
@@ -72,8 +75,8 @@ Xem đầy đủ tại [ghi chú phát hành v2.0.0](https://github.com/beolamta
 
 ### Dành cho macOS:
 1. Tải file `.dmg` tương ứng với dòng máy của bạn:
-   - [Tải QDown cho Mac Apple Silicon (.dmg)](https://github.com/beolamtat/qtube/releases/download/v2.0.0/QDown-2.0.0-AppleSilicon.dmg)
-   - [Tải QDown cho Mac chip Intel (.dmg)](https://github.com/beolamtat/qtube/releases/download/v2.0.0/QDown-2.0.0-Intel.dmg)
+   - [Tải QDown cho Mac Apple Silicon (.dmg)](https://github.com/beolamtat/qtube/releases/download/v2.0.1/QDown-2.0.1-AppleSilicon.dmg)
+   - [Tải QDown cho Mac chip Intel (.dmg)](https://github.com/beolamtat/qtube/releases/download/v2.0.1/QDown-2.0.1-Intel.dmg)
 2. Mở file `.dmg` vừa tải về, kéo biểu tượng **QDown** vào thư mục **Applications**.
 3. Mở **QDown** từ Launchpad hoặc thư mục Applications để sử dụng.
 
@@ -85,7 +88,7 @@ Xem đầy đủ tại [ghi chú phát hành v2.0.0](https://github.com/beolamta
 > *(Bạn chỉ cần thực hiện bước này một lần duy nhất).*
 
 ### Dành cho Windows:
-1. Tải file cài đặt trọn gói: [**Tải về QDown-2.0.0-Windows-x64-Setup.exe**](https://github.com/beolamtat/qtube/releases/download/v2.0.0/QDown-2.0.0-Windows-x64-Setup.exe) (~86 MB)
+1. Tải file cài đặt trọn gói: [**Tải về QDown-2.0.1-Windows-x64-Setup.exe**](https://github.com/beolamtat/qtube/releases/download/v2.0.1/QDown-2.0.1-Windows-x64-Setup.exe) (~86 MB)
 2. Mở file setup vừa tải và nhấn **Next** để hoàn tất cài đặt (đã gồm sẵn toàn bộ công cụ cần thiết, không cần cài thêm gì).
 3. Mở **QDown** từ Desktop hoặc Start Menu để bắt đầu sử dụng.
 
