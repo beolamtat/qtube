@@ -10,15 +10,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/beolamtat/qtube/releases/download/v1.0.8/QDown-1.0.8-AppleSilicon.dmg">
+  <a href="https://github.com/beolamtat/qtube/releases/download/v2.0.0/QDown-2.0.0-AppleSilicon.dmg">
     <img src="https://img.shields.io/badge/macOS-Apple%20Silicon%20(.dmg)-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Apple Silicon">
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/beolamtat/qtube/releases/download/v1.0.8/QDown-1.0.8-Intel.dmg">
+  <a href="https://github.com/beolamtat/qtube/releases/download/v2.0.0/QDown-2.0.0-Intel.dmg">
     <img src="https://img.shields.io/badge/macOS-Intel%20Chip%20(.dmg)-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Intel">
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/beolamtat/qtube/releases/download/v1.0.8/QDown-1.0.8-Windows-x64-Setup.exe">
+  <a href="https://github.com/beolamtat/qtube/releases/download/v2.0.0/QDown-2.0.0-Windows-x64-Setup.exe">
     <img src="https://img.shields.io/badge/Windows-10%2F11%20x64%20(.exe)-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows Setup">
   </a>
 </p>
@@ -31,38 +31,19 @@ Chọn phiên bản phù hợp với thiết bị của bạn:
 
 | Hệ điều hành | Dòng máy / Cấu hình | Định dạng | Link tải trực tiếp |
 | :--- | :--- | :---: | :--- |
-|  **macOS** | **Mac Apple Silicon** | `.dmg` | [Tải về QDown-1.0.8-AppleSilicon.dmg](https://github.com/beolamtat/qtube/releases/download/v1.0.8/QDown-1.0.8-AppleSilicon.dmg) |
-|  **macOS** | **Mac chip Intel** | `.dmg` | [Tải về QDown-1.0.8-Intel.dmg](https://github.com/beolamtat/qtube/releases/download/v1.0.8/QDown-1.0.8-Intel.dmg) |
-| 🪟 **Windows** | **Windows 10 / 11 (64-bit)** | `.exe` | [Tải về QDown-1.0.8-Windows-x64-Setup.exe](https://github.com/beolamtat/qtube/releases/download/v1.0.8/QDown-1.0.8-Windows-x64-Setup.exe) |
+|  **macOS** | **Mac Apple Silicon** | `.dmg` | [Tải về QDown-2.0.0-AppleSilicon.dmg](https://github.com/beolamtat/qtube/releases/download/v2.0.0/QDown-2.0.0-AppleSilicon.dmg) |
+|  **macOS** | **Mac chip Intel** | `.dmg` | [Tải về QDown-2.0.0-Intel.dmg](https://github.com/beolamtat/qtube/releases/download/v2.0.0/QDown-2.0.0-Intel.dmg) |
+| 🪟 **Windows** | **Windows 10 / 11 (64-bit)** | `.exe` | [Tải về QDown-2.0.0-Windows-x64-Setup.exe](https://github.com/beolamtat/qtube/releases/download/v2.0.0/QDown-2.0.0-Windows-x64-Setup.exe) |
 
-### 🧪 Bản thử nghiệm QDown 2.0.0 (Pre-release)
-
-QDown 2.0.0 được **viết lại hoàn toàn**, Mac và Windows giờ có cùng tính năng. Đây là bản thử nghiệm: người dùng 1.0.8 **không** bị tự động cập nhật. Muốn dùng thử thì tải trực tiếp:
-
-| Hệ điều hành | Dòng máy | Link tải bản thử nghiệm |
-| :--- | :--- | :--- |
-|  **macOS 13+** | Apple Silicon | [QDown-2.0.0-AppleSilicon.dmg](https://github.com/beolamtat/qtube/releases/download/v2.0.0/QDown-2.0.0-AppleSilicon.dmg) (~66 MB) |
-|  **macOS 13+** | Chip Intel | [QDown-2.0.0-Intel.dmg](https://github.com/beolamtat/qtube/releases/download/v2.0.0/QDown-2.0.0-Intel.dmg) (~68 MB) |
-| 🪟 **Windows 10 / 11** | 64-bit | [QDown-2.0.0-Windows-x64-Setup.exe](https://github.com/beolamtat/qtube/releases/download/v2.0.0/QDown-2.0.0-Windows-x64-Setup.exe) (~86 MB) |
-
-**Điểm mới chính:**
-- Chọn chất lượng riêng cho từng link, kèm dung lượng ước tính. Không cần chờ đọc xong, bấm Tải là app lấy bản tốt nhất.
-- Ưu tiên H.264 + AAC, file mở được ngay. Video dọc (Shorts/TikTok/Reels) báo đúng độ phân giải.
-- Tạm dừng / tiếp tục từng video, hẹn giờ tải, kéo-thả sắp xếp hàng đợi, mẫu tên file, giới hạn tốc độ, proxy, lịch sử tải.
-- Đã thử tải thật: YouTube, TikTok, Facebook, Instagram, X, SoundCloud, Dailymotion, Twitch. Lỗi được báo bằng tiếng Việt, kèm cách khắc phục.
-- Bộ cài Windows không còn cần .NET 8 hay Windows App SDK.
+**Mới ở v2.0.0 — viết lại hoàn toàn, Mac và Windows cùng tính năng:**
+- **Chọn chất lượng riêng cho từng link**, kèm dung lượng ước tính (4K / 2K / 1080p / 720p / 480p / MP3 / M4A). Không cần chờ đọc xong: bấm Tải là app lấy bản tốt nhất.
+- **File mở được ngay**: ưu tiên H.264 + AAC; trên Windows chưa có bộ giải mã HEVC, app tự chọn H.264. Video dọc (Shorts/TikTok/Reels) báo đúng độ phân giải.
+- **Tạm dừng / Tiếp tục** từng video, **hẹn giờ tải** (ví dụ 23:00–06:00), **kéo-thả sắp xếp hàng đợi**, **mẫu tên file**, giới hạn tốc độ, proxy, **lịch sử tải**.
+- **Sửa gốc lỗi tải YouTube**: yt-dlp 2026.12.06, kèm sẵn ffprobe để SponsorBlock cắt được đoạn tài trợ.
+- Đã thử tải thật: YouTube (video, Shorts, Music, playlist, Mix), TikTok, Facebook, Instagram, X, SoundCloud, Dailymotion, Twitch. Lỗi được báo bằng tiếng Việt, kèm cách khắc phục.
+- **Đang dùng 1.0.8?** App sẽ tự mời cập nhật; hàng đợi và cài đặt cũ được giữ nguyên.
 
 Xem đầy đủ tại [ghi chú phát hành v2.0.0](https://github.com/beolamtat/qtube/releases/tag/v2.0.0).
-
-**Mới ở v1.0.8:**
-- **Nhận diện thông minh & Hộp thoại YouTube Mix:** Tự động phát hiện các đài phát / danh sách kết hợp YouTube Mix (`RD...`, `UL...`, `PU...`) khi copy link, hiển thị lựa chọn thông minh *"Chỉ tải video này (Khuyên dùng)"* hoặc *"Xem & Tải toàn bộ danh sách Mix"*, tránh vô tình kéo hàng chục video gợi ý vào hàng chờ. Hỗ trợ lọc theo ca sĩ/nghệ sĩ trong danh sách.
-- **Trích xuất liên kết chuẩn xác (Link Trimming):** Tự động lọc bỏ các dấu câu thừa ở cuối URL khi dán/sao chép (`. , ; ! ? ) ] } ' "`), tương thích trên cả macOS và Windows.
-- **Cải tiến tự động cập nhật (Hot Update):**
-  - Windows: Nâng cấp cơ chế cập nhật tự động chạy ngầm Inno Setup không hiển thị wizard (`/VERYSILENT`), tự động đóng và khởi động lại phiên bản mới mượt mà.
-  - macOS: Ghi nhận lỗi và hiển thị thông báo chi tiết khi macOS App Management hạn chế quyền thay thế ứng dụng, mở Finder để người dùng kéo thả mà không bị lặp cập nhật.
-- **Khắc phục triệt để lỗi xung đột Dialog & Tối ưu đa luồng trên Windows:** Ngăn chặn hoàn toàn lỗi crash WinUI do mở đồng thời nhiều ContentDialog bằng cơ chế khóa bất đồng bộ (`SemaphoreSlim`), phân bổ ngay các lượt tải tiếp theo khi tăng số lượng tải đồng thời.
-- **Tối ưu hóa bộ giải mã & Tốc độ tải phân mảnh:** Cập nhật chiến lược client (`web_embedded`, `ios,mweb,web`), tự động thử lại khi gặp mã lỗi định dạng (`isFormatError`) và nâng cấp tải phân mảnh `--concurrent-fragments 4`.
-- **Đồng bộ website tải về:** Cập nhật link tải và hướng dẫn cài đặt mới nhất trên Landing Page [https://qdown.vercel.app](https://qdown.vercel.app).
 
 ---
 
@@ -70,13 +51,13 @@ Xem đầy đủ tại [ghi chú phát hành v2.0.0](https://github.com/beolamta
 
 - **Tự động 100%**: Chỉ cần dán link là tải, tự động vượt cơ chế chặn bot mà không cần thao tác thủ công.
 - **Đóng gói trọn gói (All-in-One Standalone)**:
-  -  **macOS (Apple Silicon)**: ~58 MB (`.dmg`).
-  -  **macOS (Intel Chip)**: ~66 MB (`.dmg`).
-  - 🪟 **Windows 10 / 11 (64-bit)**: ~79 MB (`Setup.exe` tích hợp sẵn .NET 8 Runtime, Windows App SDK và bộ giải mã).
+  -  **macOS (Apple Silicon)**: ~66 MB (`.dmg`).
+  -  **macOS (Intel Chip)**: ~68 MB (`.dmg`).
+  - 🪟 **Windows 10 / 11 (64-bit)**: ~86 MB (`Setup.exe` đã gồm bộ tải và bộ giải mã, không cần .NET).
   - Đóng gói độc lập trọn gói, mở app là dùng ngay mà không cần cài thêm bất kỳ runtime hay phần mềm phụ trợ nào.
 - **Giao diện Native hiện đại**:
-  - macOS: Giao diện SwiftUI tối ưu với Menu Bar icon chạy nền.
-  - Windows: Giao diện Fluent Design (WinUI 3) chuẩn Windows 11 với hiệu ứng nền Mica, thông báo Windows Toast.
+  - Một giao diện chung cho macOS và Windows, sáng/tối theo hệ thống, nhẹ và khởi động nhanh.
+  - Chạy nền trên Menu Bar (Mac) / khay hệ thống (Windows), thông báo khi tải xong.
 - **Chống ngủ máy (Sleep Prevention)**: Tự động giữ máy luôn thức trong quá trình tải để không bị đứt kết nối mạng giữa chừng.
 - **Tự động bắt link Clipboard**: Copy link video/âm thanh từ bất kỳ trình duyệt nào là app tự động nhận diện và đưa vào danh sách tải ngay.
 - **Hỗ trợ Playlist & Danh sách phát**: Quét và xem trước danh sách phát, hỗ trợ tải trọn bộ và nhận diện thông minh đài phát Mix.
@@ -91,8 +72,8 @@ Xem đầy đủ tại [ghi chú phát hành v2.0.0](https://github.com/beolamta
 
 ### Dành cho macOS:
 1. Tải file `.dmg` tương ứng với dòng máy của bạn:
-   - [Tải QDown cho Mac Apple Silicon (.dmg)](https://github.com/beolamtat/qtube/releases/download/v1.0.8/QDown-1.0.8-AppleSilicon.dmg)
-   - [Tải QDown cho Mac chip Intel (.dmg)](https://github.com/beolamtat/qtube/releases/download/v1.0.8/QDown-1.0.8-Intel.dmg)
+   - [Tải QDown cho Mac Apple Silicon (.dmg)](https://github.com/beolamtat/qtube/releases/download/v2.0.0/QDown-2.0.0-AppleSilicon.dmg)
+   - [Tải QDown cho Mac chip Intel (.dmg)](https://github.com/beolamtat/qtube/releases/download/v2.0.0/QDown-2.0.0-Intel.dmg)
 2. Mở file `.dmg` vừa tải về, kéo biểu tượng **QDown** vào thư mục **Applications**.
 3. Mở **QDown** từ Launchpad hoặc thư mục Applications để sử dụng.
 
@@ -104,8 +85,8 @@ Xem đầy đủ tại [ghi chú phát hành v2.0.0](https://github.com/beolamta
 > *(Bạn chỉ cần thực hiện bước này một lần duy nhất).*
 
 ### Dành cho Windows:
-1. Tải file cài đặt trọn gói: [**Tải về QDown-1.0.8-Windows-x64-Setup.exe**](https://github.com/beolamtat/qtube/releases/download/v1.0.8/QDown-1.0.8-Windows-x64-Setup.exe) (~79 MB)
-2. Mở file setup vừa tải và nhấn **Next** để hoàn tất cài đặt (đã tích hợp sẵn trọn gói .NET 8 Runtime, Windows App SDK và toàn bộ công cụ cần thiết).
+1. Tải file cài đặt trọn gói: [**Tải về QDown-2.0.0-Windows-x64-Setup.exe**](https://github.com/beolamtat/qtube/releases/download/v2.0.0/QDown-2.0.0-Windows-x64-Setup.exe) (~86 MB)
+2. Mở file setup vừa tải và nhấn **Next** để hoàn tất cài đặt (đã gồm sẵn toàn bộ công cụ cần thiết, không cần cài thêm gì).
 3. Mở **QDown** từ Desktop hoặc Start Menu để bắt đầu sử dụng.
 
 > [!NOTE]
